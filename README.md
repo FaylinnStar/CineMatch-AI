@@ -24,6 +24,7 @@ Traditional recommendation systems often rely on a single approach. CineMatch-AI
 
 ## 🛠️ Technology Stack
 
+
 | Technology | Purpose |
 |---|---|
 | Python | Core programming |
@@ -36,6 +37,14 @@ Traditional recommendation systems often rely on a single approach. CineMatch-AI
 | Jupyter Notebook | Exploratory data analysis |
 
 ## 🧠 Recommendation Methodology
+
+## Application Preview
+
+![CineMatch-AI showing movie recommendations with posters](assets/screenshots/recommendations.png)
+
+## 🚀 Live Demo
+
+[Launch CineMatch-AI](https://faylinnstar-cinematch-ai-srcapp-t0fxxs.streamlit.app)
 
 ### Content-Based Filtering
 Movie metadata is transformed into numerical feature vectors using TF-IDF. Cosine similarity is used to identify movies with similar characteristics.
